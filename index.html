@@ -3122,7 +3122,7 @@ h2{font-size:clamp(34px,3.5vw,54px)!important}
 #cjenik::before{inset:0;background-image:url(img/tapeta.webp);background-size:cover;opacity:.07;mix-blend-mode:multiply}
 #cjenik::after{background-image:url(img/kist.svg);width:min(60vw,360px);aspect-ratio:8/1;right:0;top:28px;opacity:.8}
 #recenzije::before{background-image:url(img/tockice.svg);width:min(80vw,380px);aspect-ratio:310/210;left:-6%;top:3%;opacity:.9}
-#kontakt::before{background-image:url(img/potezi.svg);width:min(92vw,520px);aspect-ratio:5/1;left:-12%;bottom:2%;opacity:.8;transform:scaleX(-1)}
+#kontakt::before{display:none!important;background-image:url(img/potezi.svg);width:min(92vw,520px);aspect-ratio:5/1;left:-12%;bottom:2%;opacity:.8;transform:scaleX(-1)}
 #pitanja::before{background-image:url(img/enso.svg);width:min(80vw,420px);aspect-ratio:1;right:-28%;bottom:-18%;opacity:.07;transform:rotate(-70deg)}
 @media(min-width:900px){#cjenik::after{right:3%;width:420px;top:44px}#recenzije::before{left:3%}}
 @media(min-width:900px){
@@ -3133,13 +3133,14 @@ h2{font-size:clamp(34px,3.5vw,54px)!important}
 .about-grid.wide .frame img{aspect-ratio:16/9!important;height:auto!important;object-fit:cover!important;border-radius:12px}
 }
 .pr:first-child{border-top:0!important}
+@media(max-width:899px){.sec{padding-block:clamp(52px,12vw,68px)!important}#usluge{padding-top:104px!important}.sec-head{margin-bottom:28px!important}}
 #recenzije::before{background-image:url(img/poz-o-nama.webp)!important;background-size:cover!important;background-position:center!important;left:0!important;right:0!important;top:0!important;width:auto!important;aspect-ratio:auto!important;height:100%!important;opacity:.7!important;-webkit-mask-image:linear-gradient(transparent,#000 25%,#000 75%,transparent);mask-image:linear-gradient(transparent,#000 25%,#000 75%,transparent)}
 @media(min-width:900px){
 .gal{max-width:none!important;grid-auto-rows:clamp(210px,19vw,320px)!important;gap:16px!important}
 #galerija .sec-head{margin-bottom:clamp(40px,4vw,64px)!important}
-.gal-cta{margin-top:56px!important}
+.gal-cta{margin-top:40px!important}
 .gal a:nth-child(6){grid-column:3/5!important;grid-row:3/5!important}
-#recenzije{padding-block:clamp(110px,10vw,160px)!important}
+#recenzije{padding-block:clamp(80px,7vw,120px)!important}
 }
 .book{background:var(--cream)!important}
 .bk{background:#fff!important;box-shadow:0 18px 50px rgba(43,36,29,.07)!important}
@@ -3147,9 +3148,9 @@ h2{font-size:clamp(34px,3.5vw,54px)!important}
 .bk .opt:hover{border-color:rgba(43,36,29,.4)!important}
 .bk .opt[aria-pressed="true"]{border-color:var(--ink)!important;background:#FBF6EC!important}
 @media(min-width:900px){
-.sec{padding-block:clamp(92px,8vw,136px)!important}
-#usluge{padding-top:clamp(110px,9vw,150px)!important}
-.sec-head{margin-bottom:clamp(48px,4.6vw,76px)!important}
+.sec{padding-block:clamp(64px,5.6vw,100px)!important}
+#usluge{padding-top:clamp(84px,7vw,112px)!important}
+.sec-head{margin-bottom:clamp(34px,3.4vw,54px)!important}
 .sec-head h2,.sec-head .num+h2{margin-top:22px!important}
 #cjenik .tabs,#cjenik [role=tablist]{margin-bottom:clamp(26px,2.6vw,40px)!important}
 .team{gap:26px!important;row-gap:48px!important}
@@ -3179,6 +3180,7 @@ h2{font-size:clamp(34px,3.5vw,54px)!important}
       <a href="#cjenik">Cjenik</a>
       <a href="#tim">Tim</a>
       <a href="#recenzije">Recenzije</a>
+      <a href="#galerija">Galerija</a>
       <a href="#pitanja">Pitanja</a>
       <a href="#kontakt">Kontakt</a>
     </nav>
